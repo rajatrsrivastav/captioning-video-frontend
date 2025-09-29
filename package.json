@@ -8,9 +8,6 @@
   "dependencies": {
     "@remotion/cli": "4.0.354",
     "@remotion/tailwind-v4": "4.0.354",
-    "cloudinary": "^2.7.0",
-    "cloudinary-core": "^2.14.0",
-    "cloudinary-react": "^1.8.1",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "remotion": "4.0.354",
